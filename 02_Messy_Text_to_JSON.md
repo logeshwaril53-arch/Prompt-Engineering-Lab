@@ -46,3 +46,23 @@ Output Requirements:
 - Correct data types
 - Completeness
 - Consistency
+## Five Test Inputs
+
+### Test Input 1 – Student Details
+Name: Arun, Age: 21, Course: Computer Science, College: ABC Engineering College, Skills: Python, Java, SQL.
+
+### Test Input 2 – Employee Details
+Employee name is Priya. She is 25 years old and works as a Software Developer at Tech Solutions. Her department is IT and her salary is 45000.
+
+### Test Input 3 – Product Details
+Product: Laptop, Brand: Dell, Price: 55000, Category: Electronics, Availability: In Stock.
+
+### Test Input 4 – Customer Details
+Customer name Ravi, phone 9876543210, city Chennai, membership Gold, total purchases 12.
+
+### Test Input 5 – Event Details
+Event name: AI Workshop. Date: 15 January 2027. Venue: VSB Engineering College. Organizer: Computer Science Department. Participants: 100.
+
+## Test Input Coverage
+
+These five inputs cover student, employee, product, customer, and event information. They help evaluate whether prompts can correctly identify different fields and convert them into structured JSON.

@@ -48,3 +48,23 @@ Output Format:
 - Grammar
 - Completeness
 - Relevance
+## Five Test Inputs
+
+### Test Input 1 – Assignment Extension
+Write an email to a college professor requesting a two-day extension for assignment submission due to a personal reason.
+
+### Test Input 2 – Internship Application
+Write an email to an HR manager expressing interest in applying for a software development internship.
+
+### Test Input 3 – Meeting Request
+Write an email to a project guide requesting a meeting to discuss project progress.
+
+### Test Input 4 – Leave Request
+Write an email to a college faculty member requesting one day of leave due to a personal reason.
+
+### Test Input 5 – Thank You Email
+Write an email to an internship mentor thanking them for their guidance and support during the internship.
+
+## Test Input Coverage
+
+These five test inputs cover academic communication, internship applications, meeting requests, leave requests, and professional appreciation. They help evaluate email quality across different situations.

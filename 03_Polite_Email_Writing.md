@@ -236,3 +236,99 @@ Student
 **Overall Observation:**
 
 Version 2 produces more professional and structured emails than Version 1. It includes appropriate subject lines, greetings, clear body content, and polite closings.
+## Version 3 – Final Improved Prompt Test Results
+
+### Test 1 – Assignment Extension
+
+**Subject:** Request for a Two-Day Extension for Assignment Submission
+
+Dear Professor,
+
+I hope this email finds you well.
+
+I am writing to respectfully request a two-day extension for submitting my assignment due to a personal reason. I sincerely apologize for any inconvenience this may cause. I would be grateful if you could kindly consider my request.
+
+Thank you for your time and understanding.
+
+Best regards,
+Student
+
+### Test 2 – Internship Application
+
+**Subject:** Application for Software Development Internship
+
+Dear Hiring Manager,
+
+I hope you are doing well.
+
+I am writing to express my interest in applying for a Software Development Internship at your organization. I am eager to enhance my programming skills, gain practical industry experience, and contribute to your team.
+
+I would appreciate the opportunity to be considered for this internship.
+
+Thank you for your time and consideration.
+
+Best regards,
+Student
+
+### Test 3 – Meeting Request
+
+**Subject:** Request for a Meeting to Discuss Project Progress
+
+Dear Professor,
+
+I hope you are doing well.
+
+I would like to request a meeting with you to discuss the current progress of my project and receive your valuable suggestions. Kindly let me know a convenient date and time based on your availability.
+
+Thank you for your continued guidance and support.
+
+Best regards,
+Student
+
+### Test 4 – Leave Request
+
+**Subject:** Request for One-Day Leave
+
+Dear Professor,
+
+I hope you are doing well.
+
+I am writing to respectfully request one day of leave due to a personal reason. I kindly request you to consider my situation and grant me permission for the day.
+
+I apologize for any inconvenience and appreciate your understanding.
+
+Thank you.
+
+Best regards,
+Student
+
+### Test 5 – Thank You Email
+
+**Subject:** Sincere Thanks for Your Internship Guidance
+
+Dear Mentor,
+
+I hope you are doing well.
+
+I would like to express my sincere gratitude for your valuable guidance and support throughout my internship. Your feedback, encouragement, and knowledge have helped me improve my technical skills and professional understanding.
+
+I truly appreciate the time and effort you dedicated to supporting my learning journey.
+
+Thank you once again.
+
+Best regards,
+Student
+
+## Version 3 – Evaluation
+
+| Test Case | Output Quality | Observation |
+|---|---|---|
+| Assignment Extension | Excellent | Respectful and complete request |
+| Internship Application | Excellent | Professional and clear |
+| Meeting Request | Excellent | Specific and courteous |
+| Leave Request | Excellent | Polite and well-structured |
+| Thank You Email | Excellent | Meaningful appreciation |
+
+**Overall Observation:**
+
+Version 3 generates professional emails with clear subjects, respectful greetings, well-organized body paragraphs, and appropriate closings. It avoids unnecessary personal details and maintains a consistent professional tone.

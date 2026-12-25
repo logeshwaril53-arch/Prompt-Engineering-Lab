@@ -146,3 +146,93 @@ Student
 **Overall Observation:**
 
 Version 1 generates simple and polite emails. However, it does not provide detailed instructions about email structure, tone, subject lines, or specific situations.
+## Version 2 – Test Results
+
+### Test 1 – Assignment Extension
+
+**Subject:** Request for Two-Day Assignment Extension
+
+Dear Professor,
+
+I hope you are doing well.
+
+I am writing to kindly request a two-day extension for submitting my assignment due to a personal reason. I would appreciate your understanding and consideration.
+
+Thank you for your time.
+
+Best regards,
+Student
+
+### Test 2 – Internship Application
+
+**Subject:** Application for Software Development Internship
+
+Dear HR Manager,
+
+I hope you are doing well.
+
+I am writing to express my interest in applying for a Software Development Internship at your organization. I am eager to develop my technical skills and gain practical experience.
+
+Thank you for considering my application.
+
+Best regards,
+Student
+
+### Test 3 – Meeting Request
+
+**Subject:** Request for a Project Progress Meeting
+
+Dear Professor,
+
+I hope you are doing well.
+
+I would like to request a meeting to discuss the current progress of my project. Please let me know a suitable date and time according to your availability.
+
+Thank you for your guidance.
+
+Best regards,
+Student
+
+### Test 4 – Leave Request
+
+**Subject:** Request for One-Day Leave
+
+Dear Faculty Member,
+
+I hope you are doing well.
+
+I am writing to request one day of leave due to a personal reason. I kindly request you to consider and approve my leave request.
+
+Thank you for your understanding.
+
+Best regards,
+Student
+
+### Test 5 – Thank You Email
+
+**Subject:** Thank You for Your Valuable Guidance
+
+Dear Mentor,
+
+I hope you are doing well.
+
+I sincerely thank you for your valuable guidance and support throughout my internship. Your suggestions and encouragement have helped me improve my knowledge and skills.
+
+Thank you for your support.
+
+Best regards,
+Student
+
+## Version 2 – Evaluation
+
+| Test Case | Output Quality | Observation |
+|---|---|---|
+| Assignment Extension | Very Good | Clear and respectful request |
+| Internship Application | Very Good | Professional introduction |
+| Meeting Request | Very Good | Includes availability request |
+| Leave Request | Very Good | Polite and structured |
+| Thank You Email | Very Good | Professional appreciation |
+
+**Overall Observation:**
+
+Version 2 produces more professional and structured emails than Version 1. It includes appropriate subject lines, greetings, clear body content, and polite closings.

@@ -198,3 +198,69 @@ Version 1 converts unstructured text into JSON successfully. However, it does no
 **Overall Observation:**
 
 Version 2 provides more consistent JSON output by specifying meaningful keys, appropriate data types, and output restrictions. However, it does not explicitly handle missing information or enforce additional validation instructions.
+## Version 3 – Final Improved Prompt Test Results
+
+### Test 1 – Student Details
+
+{
+  "name": "Arun",
+  "age": 21,
+  "course": "Computer Science",
+  "college": "ABC Engineering College",
+  "skills": ["Python", "Java", "SQL"]
+}
+
+### Test 2 – Employee Details
+
+{
+  "employee_name": "Priya",
+  "age": 25,
+  "job_role": "Software Developer",
+  "company": "Tech Solutions",
+  "department": "IT",
+  "salary": 45000
+}
+
+### Test 3 – Product Details
+
+{
+  "product": "Laptop",
+  "brand": "Dell",
+  "price": 55000,
+  "category": "Electronics",
+  "availability": "In Stock"
+}
+
+### Test 4 – Customer Details
+
+{
+  "customer_name": "Ravi",
+  "phone": "9876543210",
+  "city": "Chennai",
+  "membership": "Gold",
+  "total_purchases": 12
+}
+
+### Test 5 – Event Details
+
+{
+  "event_name": "AI Workshop",
+  "date": "15 January 2027",
+  "venue": "VSB Engineering College",
+  "organizer": "Computer Science Department",
+  "participants": 100
+}
+
+## Version 3 – Evaluation
+
+| Test Case | Output Quality | Observation |
+|---|---|---|
+| Student | Excellent | Correct fields and array |
+| Employee | Excellent | Appropriate numeric values |
+| Product | Excellent | Structured product information |
+| Customer | Excellent | Phone number preserved as string |
+| Event | Excellent | All event fields organized |
+
+**Overall Observation:**
+
+Version 3 produces structured and consistent JSON outputs. It provides clear instructions for field extraction, data types, missing information, and JSON syntax. Therefore, it is more reliable for structured data transformation.

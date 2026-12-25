@@ -57,3 +57,16 @@ Machine Learning is a branch of Artificial Intelligence that enables systems to 
 
 ### Test Input 5 – Renewable Energy
 Renewable energy comes from natural sources such as sunlight, wind, and water. Solar panels and wind turbines generate electricity with lower environmental impact. Renewable energy helps reduce dependence on fossil fuels and supports a cleaner future.
+## Version 1 – Test Results
+
+| Test Case | Output Quality | Observation |
+|---|---|---|
+| Test 1 – AI | Good | Main idea identified |
+| Test 2 – Cloud Computing | Good | Important benefits included |
+| Test 3 – Cybersecurity | Good | Main threats and protection included |
+| Test 4 – Machine Learning | Good | Definition and applications included |
+| Test 5 – Renewable Energy | Good | Sources and benefits included |
+
+**Overall Observation:**
+
+Version 1 generates simple and understandable summaries. However, it does not specify a word limit, structure, or detailed formatting requirements.

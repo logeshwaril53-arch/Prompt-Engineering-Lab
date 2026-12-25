@@ -264,3 +264,28 @@ Version 2 provides more consistent JSON output by specifying meaningful keys, ap
 **Overall Observation:**
 
 Version 3 produces structured and consistent JSON outputs. It provides clear instructions for field extraction, data types, missing information, and JSON syntax. Therefore, it is more reliable for structured data transformation.
+## Prompt Performance Comparison
+
+### Comparison Table
+
+| Evaluation Criteria | Version 1 | Version 2 | Version 3 |
+|---|---|---|---|
+| JSON Validity | Good | Very Good | Excellent |
+| Data Accuracy | Good | Very Good | Excellent |
+| Correct Data Types | Moderate | Very Good | Excellent |
+| Completeness | Good | Very Good | Excellent |
+| Missing Value Handling | Not Specified | Not Specified | Specified |
+| Output Consistency | Moderate | Good | Excellent |
+| Overall Performance | Good | Very Good | Excellent |
+
+### Best Performing Prompt
+
+**Version 3 – Final Improved Prompt**
+
+Version 3 performed best because it provides detailed instructions for extracting information, selecting appropriate data types, handling missing values, and generating valid JSON.
+
+### Final Conclusion
+
+This experiment demonstrates that prompt engineering improves the accuracy and consistency of structured data extraction. Version 1 provides basic JSON conversion, while Version 2 improves field organization and output restrictions.
+
+Version 3 provides more detailed instructions and better control over the output format. Therefore, Version 3 is selected as the best-performing prompt for converting messy text into JSON.

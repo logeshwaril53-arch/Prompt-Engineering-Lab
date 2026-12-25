@@ -332,3 +332,30 @@ Student
 **Overall Observation:**
 
 Version 3 generates professional emails with clear subjects, respectful greetings, well-organized body paragraphs, and appropriate closings. It avoids unnecessary personal details and maintains a consistent professional tone.
+## Prompt Performance Comparison
+
+### Comparison Table
+
+| Evaluation Criteria | Version 1 | Version 2 | Version 3 |
+|---|---|---|---|
+| Politeness | Good | Very Good | Excellent |
+| Professional Tone | Good | Very Good | Excellent |
+| Clarity | Good | Very Good | Excellent |
+| Grammar | Good | Very Good | Excellent |
+| Completeness | Moderate | Very Good | Excellent |
+| Email Structure | Basic | Good | Excellent |
+| Overall Performance | Good | Very Good | Excellent |
+
+### Best Performing Prompt
+
+**Version 3 – Final Improved Prompt**
+
+Version 3 performed best because it provides clear instructions for professional tone, respectful language, email structure, grammar, and relevant content. It generates well-organized emails for different professional situations.
+
+### Final Conclusion
+
+This experiment demonstrates that prompt engineering improves the quality of AI-generated emails. Version 1 produces basic emails, while Version 2 improves the structure and professional tone.
+
+Version 3 generates more complete, polite, and professional emails with appropriate subject lines, greetings, body paragraphs, and closings.
+
+Therefore, Version 3 is selected as the best-performing prompt for professional email writing.

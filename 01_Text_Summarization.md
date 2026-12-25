@@ -70,3 +70,33 @@ Renewable energy comes from natural sources such as sunlight, wind, and water. S
 **Overall Observation:**
 
 Version 1 generates simple and understandable summaries. However, it does not specify a word limit, structure, or detailed formatting requirements.
+## Version 2 – Test Results
+
+### Test 1 – Artificial Intelligence
+Artificial Intelligence enables computers to perform tasks that usually require human intelligence. It is widely used in healthcare, education, banking, and transportation. AI improves efficiency and supports better decision-making.
+
+### Test 2 – Cloud Computing
+Cloud computing provides internet-based data storage and access. It offers flexibility, scalability, and cost savings. Organizations use cloud services to manage applications and data efficiently.
+
+### Test 3 – Cybersecurity
+Cybersecurity protects computers, networks, and sensitive information from digital threats. Common threats include phishing, malware, and ransomware. Strong passwords, regular updates, and user awareness help reduce these risks.
+
+### Test 4 – Machine Learning
+Machine Learning is a branch of Artificial Intelligence that learns patterns from data. It uses these patterns to make predictions without requiring explicit programming for every task. Applications include recommendation systems and fraud detection.
+
+### Test 5 – Renewable Energy
+Renewable energy comes from natural resources such as sunlight, wind, and water. Solar panels and wind turbines generate electricity with less environmental impact. It reduces fossil fuel dependence and supports environmental sustainability.
+
+## Version 2 – Evaluation
+
+| Test Case | Output Quality | Observation |
+|---|---|---|
+| Test 1 | Very Good | Clear explanation |
+| Test 2 | Very Good | Important benefits retained |
+| Test 3 | Very Good | Threats and solutions included |
+| Test 4 | Very Good | Definition and applications explained |
+| Test 5 | Very Good | Environmental benefits highlighted |
+
+**Overall Observation:**
+
+Version 2 produces clearer and more concise summaries than Version 1. However, it does not provide a fixed title and key takeaways format.

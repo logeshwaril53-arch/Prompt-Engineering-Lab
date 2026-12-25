@@ -68,3 +68,81 @@ Write an email to an internship mentor thanking them for their guidance and supp
 ## Test Input Coverage
 
 These five test inputs cover academic communication, internship applications, meeting requests, leave requests, and professional appreciation. They help evaluate email quality across different situations.
+## Version 1 – Test Results
+
+### Test 1 – Assignment Extension
+
+**Subject:** Request for Assignment Extension
+
+Dear Professor,
+
+I kindly request a two-day extension to submit my assignment due to a personal reason. I would be grateful if you could consider my request.
+
+Thank you for your understanding.
+
+Best regards,
+Student
+
+### Test 2 – Internship Application
+
+**Subject:** Internship Application
+
+Dear HR Manager,
+
+I am interested in applying for a software development internship at your organization. I would appreciate the opportunity to learn and contribute to your team.
+
+Thank you for your consideration.
+
+Best regards,
+Student
+
+### Test 3 – Meeting Request
+
+**Subject:** Request for Project Meeting
+
+Dear Professor,
+
+I would like to request a meeting to discuss my project progress. Please let me know a convenient time for you.
+
+Thank you.
+
+Best regards,
+Student
+
+### Test 4 – Leave Request
+
+**Subject:** Request for One-Day Leave
+
+Dear Faculty Member,
+
+I kindly request one day of leave due to a personal reason. I would appreciate your approval.
+
+Thank you for your understanding.
+
+Best regards,
+Student
+
+### Test 5 – Thank You Email
+
+**Subject:** Thank You for Your Guidance
+
+Dear Mentor,
+
+Thank you for your valuable guidance and support during my internship. I appreciate the knowledge and experience you have shared with me.
+
+Best regards,
+Student
+
+## Version 1 – Evaluation
+
+| Test Case | Output Quality | Observation |
+|---|---|---|
+| Assignment Extension | Good | Polite request |
+| Internship Application | Good | Basic professional message |
+| Meeting Request | Good | Clear meeting request |
+| Leave Request | Good | Respectful leave request |
+| Thank You Email | Good | Expresses appreciation |
+
+**Overall Observation:**
+
+Version 1 generates simple and polite emails. However, it does not provide detailed instructions about email structure, tone, subject lines, or specific situations.

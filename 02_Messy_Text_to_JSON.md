@@ -66,3 +66,69 @@ Event name: AI Workshop. Date: 15 January 2027. Venue: VSB Engineering College. 
 ## Test Input Coverage
 
 These five inputs cover student, employee, product, customer, and event information. They help evaluate whether prompts can correctly identify different fields and convert them into structured JSON.
+## Version 1 – Test Results
+
+### Test 1 – Student Details
+
+{
+  "name": "Arun",
+  "age": 21,
+  "course": "Computer Science",
+  "college": "ABC Engineering College",
+  "skills": ["Python", "Java", "SQL"]
+}
+
+### Test 2 – Employee Details
+
+{
+  "employee_name": "Priya",
+  "age": 25,
+  "job_role": "Software Developer",
+  "company": "Tech Solutions",
+  "department": "IT",
+  "salary": 45000
+}
+
+### Test 3 – Product Details
+
+{
+  "product": "Laptop",
+  "brand": "Dell",
+  "price": 55000,
+  "category": "Electronics",
+  "availability": "In Stock"
+}
+
+### Test 4 – Customer Details
+
+{
+  "customer_name": "Ravi",
+  "phone": "9876543210",
+  "city": "Chennai",
+  "membership": "Gold",
+  "total_purchases": 12
+}
+
+### Test 5 – Event Details
+
+{
+  "event_name": "AI Workshop",
+  "date": "15 January 2027",
+  "venue": "VSB Engineering College",
+  "organizer": "Computer Science Department",
+  "participants": 100
+}
+
+## Version 1 – Evaluation
+
+| Test Case | Output Quality | Observation |
+|---|---|---|
+| Student | Good | Student details extracted |
+| Employee | Good | Employee information structured |
+| Product | Good | Product fields identified |
+| Customer | Good | Customer information extracted |
+| Event | Good | Event details organized |
+
+**Overall Observation:**
+
+Version 1 converts unstructured text into JSON successfully. However, it does not specify JSON validation, data types, missing values, or output restrictions.

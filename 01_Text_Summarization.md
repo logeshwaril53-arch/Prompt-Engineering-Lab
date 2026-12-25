@@ -100,3 +100,83 @@ Renewable energy comes from natural resources such as sunlight, wind, and water.
 **Overall Observation:**
 
 Version 2 produces clearer and more concise summaries than Version 1. However, it does not provide a fixed title and key takeaways format.
+## Version 3 – Final Improved Prompt Test Results
+
+### Test 1 – Artificial Intelligence
+
+**Title:** Applications of Artificial Intelligence
+
+**Summary:**
+
+Artificial Intelligence enables computers to perform tasks that normally require human intelligence. It is used in healthcare, education, banking, and transportation. AI improves efficiency and supports better decision-making. It is becoming an important technology across many industries.
+
+**Key Takeaways:**
+- AI supports human-like intelligent tasks.
+- It is used across multiple industries.
+- It improves efficiency and decision-making.
+
+### Test 2 – Cloud Computing
+
+**Title:** Benefits of Cloud Computing
+
+**Summary:**
+
+Cloud computing allows users to store and access data through the internet. It provides flexibility, scalability, and cost savings. Organizations use cloud services to manage applications and data. It reduces dependence on local storage systems.
+
+**Key Takeaways:**
+- Data can be accessed over the internet.
+- Cloud services offer flexibility and scalability.
+- Organizations benefit from cost-effective storage.
+
+### Test 3 – Cybersecurity
+
+**Title:** Importance of Cybersecurity
+
+**Summary:**
+
+Cybersecurity protects computers, networks, and sensitive information from digital attacks. Common threats include phishing, malware, and ransomware. Strong passwords and security updates help protect systems. User awareness also plays an important role in reducing cyber risks.
+
+**Key Takeaways:**
+- Cybersecurity protects digital information.
+- Phishing and malware are common threats.
+- Security practices reduce cyber risks.
+
+### Test 4 – Machine Learning
+
+**Title:** Understanding Machine Learning
+
+**Summary:**
+
+Machine Learning is a branch of Artificial Intelligence that learns from data. It identifies patterns and makes predictions. It does not require explicit programming for every task. Common applications include recommendation systems and fraud detection.
+
+**Key Takeaways:**
+- Machine Learning is part of AI.
+- It learns patterns from data.
+- It supports predictions and automated decisions.
+
+### Test 5 – Renewable Energy
+
+**Title:** Advantages of Renewable Energy
+
+**Summary:**
+
+Renewable energy comes from natural sources such as sunlight, wind, and water. Solar panels and wind turbines generate electricity. These sources have lower environmental impacts. Renewable energy reduces dependence on fossil fuels and supports a cleaner future.
+
+**Key Takeaways:**
+- Renewable energy uses natural resources.
+- Solar and wind are important energy sources.
+- It supports a cleaner environment.
+
+## Version 3 – Evaluation
+
+| Test Case | Output Quality | Observation |
+|---|---|---|
+| Test 1 | Excellent | Structured and informative |
+| Test 2 | Excellent | Clear title and key points |
+| Test 3 | Excellent | Organized security information |
+| Test 4 | Excellent | Accurate and structured explanation |
+| Test 5 | Excellent | Main ideas clearly presented |
+
+**Overall Observation:**
+
+Version 3 provides the most structured output. It includes a title, a four-sentence summary, and three key takeaways. It is more suitable for consistent and professional summarization.

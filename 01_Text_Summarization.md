@@ -41,3 +41,19 @@ Output Format:
 - Completeness
 - Conciseness
 - Relevance
+## Five Test Inputs
+
+### Test Input 1 – Artificial Intelligence
+Artificial Intelligence enables computers to perform tasks that normally require human intelligence. It is used in healthcare, education, banking, and transportation. AI improves efficiency and helps people make better decisions.
+
+### Test Input 2 – Cloud Computing
+Cloud computing allows users to store and access data over the internet instead of using only local computers. It provides flexibility, scalability, and cost savings. Many organizations use cloud services for applications and data storage.
+
+### Test Input 3 – Cybersecurity
+Cybersecurity protects computers, networks, and sensitive information from digital attacks. Common threats include phishing, malware, and ransomware. Strong passwords, security updates, and awareness help reduce cyber risks.
+
+### Test Input 4 – Machine Learning
+Machine Learning is a branch of Artificial Intelligence that enables systems to learn from data. It identifies patterns and makes predictions without being explicitly programmed for every task. It is widely used in recommendation systems and fraud detection.
+
+### Test Input 5 – Renewable Energy
+Renewable energy comes from natural sources such as sunlight, wind, and water. Solar panels and wind turbines generate electricity with lower environmental impact. Renewable energy helps reduce dependence on fossil fuels and supports a cleaner future.

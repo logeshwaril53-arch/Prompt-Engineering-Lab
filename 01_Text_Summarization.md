@@ -180,3 +180,27 @@ Renewable energy comes from natural sources such as sunlight, wind, and water. S
 **Overall Observation:**
 
 Version 3 provides the most structured output. It includes a title, a four-sentence summary, and three key takeaways. It is more suitable for consistent and professional summarization.
+## Prompt Performance Comparison
+
+### Comparison Table
+
+| Evaluation Criteria | Version 1 | Version 2 | Version 3 |
+|---|---|---|---|
+| Accuracy | Good | Very Good | Very Good |
+| Clarity | Good | Very Good | Excellent |
+| Completeness | Moderate | Good | Very Good |
+| Consistency | Moderate | Good | Excellent |
+| Formatting | Basic | Basic | Excellent |
+| Overall Performance | Good | Very Good | Excellent |
+
+### Best Performing Prompt
+
+**Version 3 – Final Improved Prompt**
+
+Version 3 performed best because it provides a clear structure and specific instructions. It generates a title, a four-sentence summary, and three key takeaways.
+
+### Final Conclusion
+
+This experiment demonstrates that prompt engineering improves the quality of AI-generated summaries. The initial prompt produces basic results, while improved prompts provide clearer and more organized outputs. Adding specific instructions and output formats makes the responses more consistent and useful.
+
+Version 3 is selected as the best-performing prompt for the text summarization task.
